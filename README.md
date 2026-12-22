@@ -2,7 +2,7 @@
 
 This repository contains the **Kubernetes Helm chart** for the **Christmas Café** application. It serves as the declarative GitOps source of truth monitored by **Argo CD**.
 
-- **Main Application & CI Pipeline Repository:** [Prabhu2802/christmas-cafe](https://github.com)
+- **Main Application & CI Pipeline Repository:** [Prabhu2802/christmas-cafe](https://github.com/Prabhu2802/christmas-cafe)
 
 ## How Automated Updates Work
 
